@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Izicasa Sénégal</title>
+  <meta name="description" content="Contactez Izicasa à Ziguinchor pour un projet digital ou une formation. Téléphone, adresse et formulaire de contact.">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo"><img src="assets/Capture_d_écran_2026-06-27_à_11.48.35-removebg-preview.png" alt="Logo Izicasa" class="logo-img"></a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+  <ul>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="formations.html">Formations</a></li>
+    <li><a href="partenariats.html">Partenariats</a></li>
+    <li><a href="avis.html">Avis</a></li>
+    <li><a href="contact.html" class="nav-cta">Nous contacter</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-glow"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb">
+      <a href="index.html">Accueil</a> / <span>Contact</span>
+    </div>
+    <div class="eyebrow">Parlons de votre projet</div>
+    <h1>Contactez-<span class="accent">nous</span></h1>
+    <p class="page-hero-desc">
+      Que ce soit pour un projet digital ou une formation, notre équipe vous répond rapidement. Nous sommes basés à Ziguinchor, Casamance.
+    </p>
+  </div>
+</header>
+
+<section class="page-section contact">
+  <div class="contact-layout">
+    <div>
+      <div class="section-label">Nos coordonnées</div>
+      <h2>Restons en contact</h2>
+      <p class="section-sub">Passez nous voir, appelez-nous ou écrivez-nous — nous sommes là pour vous accompagner.</p>
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Adresse</h4>
+            <p>Château d'Eau, Ziguinchor 27000, Sénégal</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Téléphone</h4>
+            <a href="tel:+221773679985">+221 77 367 99 85</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/221773679985" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div>
+            <h4>Site web</h4>
+            <a href="http://izicasasn.com" target="_blank" rel="noopener">izicasasn.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Horaires</h4>
+            <p>Lundi – Vendredi : 8h – 15h30</p>
+          </div>
+        </div>
+      </div>
+      <div class="map-container">
+        <iframe
+          title="Localisation Izicasa — Château d'Eau, Ziguinchor"
+          src="https://maps.google.com/maps?q=Ch%C3%A2teau+d%27Eau,+Ziguinchor+27000,+S%C3%A9n%C3%A9gal&hl=fr&z=16&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Izicasa+S%C3%A9n%C3%A9gal+Ziguinchor"
+        target="_blank"
+        rel="noopener"
+        class="map-link"
+      >
+        Ouvrir dans Google Maps →
+      </a>
+    </div>
+
+    <div>
+      <div class="section-label">Formulaire</div>
+      <h2>Envoyez-nous un message</h2>
+      <p class="section-sub" style="margin-bottom:1.5rem;">Remplissez le formulaire et nous vous recontactons sous 24h.</p>
+
+      <div id="form-success" class="form-success" role="status" aria-live="polite"></div>
+      <div id="form-error" class="form-error" role="alert" aria-live="assertive"></div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <!-- Honeypot anti-spam (ne pas remplir) -->
+        <div class="form-honeypot" aria-hidden="true">
+          <label for="website">Site web</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nom">Prénom & Nom *</label>
+            <input type="text" id="nom" name="nom" placeholder="Mamadou Diallo" required>
+          </div>
+          <div class="form-group">
+            <label for="telephone">Téléphone *</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="77 000 00 00" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+        </div>
+        <div class="form-group">
+          <label for="service">Je suis intéressé par</label>
+          <select id="service" name="service">
+            <option value="">Choisir un service...</option>
+            <option>Gestion des réseaux sociaux</option>
+            <option>Production vidéo</option>
+            <option>Création de site web</option>
+            <option>Publicité digitale</option>
+            <option>Identité visuelle</option>
+            <option>Stratégie digitale</option>
+            <option>Formation Marketing Digital</option>
+            <option>Formation Montage Vidéo</option>
+            <option>Formation Réseaux sociaux</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre demande..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Envoyer le message ↗</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="page-section alt">
+  <div class="section-label">Questions fréquentes</div>
+  <h2>FAQ</h2>
+  <p class="section-sub wide">Les réponses aux questions les plus courantes avant de nous contacter.</p>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Quel est le délai de réponse ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Nous répondons généralement sous 24 heures ouvrées. Pour une demande urgente, contactez-nous directement par WhatsApp.
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Proposez-vous des devis gratuits ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Oui, nous établissons un devis personnalisé et gratuit après un premier échange sur vos besoins et objectifs.
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Les formations sont-elles en présentiel ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Oui, toutes nos formations se déroulent en présentiel à notre bureau de Ziguinchor, avec des sessions pratiques et un suivi individualisé.
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button">
+        Travaillez-vous avec des clients hors de Ziguinchor ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Absolument. Nous accompagnons des clients dans tout le Sénégal et à l'international, en présentiel ou à distance selon le projet.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="logo" style="margin-bottom:0.4rem;">Izi<span>casa</span></div>
+    <p>© 2026 Izicasa Sénégal. Agence de communication digitale et multimédia.</p>
+  </div>
+  <div class="footer-links">
+    <a href="services.html">Services</a>
+    <a href="formations.html">Formations</a>
+    <a href="partenariats.html">Partenariats</a>
+    <a href="avis.html">Avis</a>
+    <a href="contact.html">Contact</a>
+    <a href="http://izicasasn.com" target="_blank" rel="noopener">izicasasn.com</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/221773679985" class="whatsapp-float" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

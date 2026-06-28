@@ -1,0 +1,96 @@
+/* En-têtes des pages internes */
+.page-hero {
+  padding: 9rem 5% 4rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(0,96,48,0.95), rgba(0,80,48,0.92));
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.page-hero-glow {
+  position: absolute;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255,229,102,0.18) 0%, transparent 70%);
+  top: -150px; right: -100px;
+  pointer-events: none;
+}
+
+.page-hero-content {
+  position: relative;
+  max-width: 720px;
+}
+
+.page-hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.page-hero h1 .accent { color: var(--accent); }
+
+.page-hero-desc {
+  font-size: 1.05rem;
+  color: var(--surface-alt);
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.breadcrumb {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-size: 0.82rem; color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover { color: var(--accent); }
+
+.breadcrumb span { color: var(--accent); }
+
+.page-section { padding: 5rem 5%; }
+
+.page-section.alt {
+  background: var(--card-strong);
+  border-top: 1px solid rgba(0,80,48,0.12);
+  border-bottom: 1px solid rgba(0,80,48,0.12);
+}
+
+.map-container {
+  width: 100%;
+  margin-top: 2rem;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  aspect-ratio: 16 / 10;
+  min-height: 280px;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: grayscale(20%) contrast(1.05);
+}
+
+.map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--forest-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.map-link:hover { color: var(--accent); }
